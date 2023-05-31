@@ -1,16 +1,12 @@
 # c code to generate unique numbers 
 
 #include<stdio.h>
-
 #include<stdlib.h>
-
 #include<time.h>
-
 
 int main()
 
 {
-
 
 int i,j,n,a[1000];
 
@@ -27,16 +23,17 @@ fp=fopen("c:unique.txt","w");
 if(fp==NULL)
 
 {
+
     printf("Error in opening file\n");
 
     exit(0);
 }
-
 printf("The unique random  numbers are:\n");
 
 for(i=0;i<n;i++)
 
 {
+
 
 a[i]=rand() % 100;
 
